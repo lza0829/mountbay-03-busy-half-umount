@@ -48,8 +48,9 @@ export default function 入口() {
       {ov && (
         <div className="格网">
           <div className="格"><span className="静">名空间</span><b>{ov.名空间数}</b></div>
-          <div className="格"><span className="静">已挂</span><b>{ov.已挂数}</b></div>
+          <div className="格"><span className="静">已挂（同源徽标）</span><b>{ov.已挂数}</b></div>
           <div className="格"><span className="静">忙点</span><b>{ov.忙点数}</b></div>
+          <div className="格"><span className="静">回滚票</span><b>{ov.回滚票数 ?? 0}</b></div>
         </div>
       )}
     </div>

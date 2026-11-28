@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app import seed
+from app.modules import tip_03_busy_half_umount as tip03
 from app.routers import api
 
 app = FastAPI(title="载界", version="0.1.0")
@@ -11,6 +12,7 @@ app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], all
 @app.on_event("startup")
 def _启动():
     seed.初始化库()
+    tip03.初始化()
 
 
 app.include_router(api)
